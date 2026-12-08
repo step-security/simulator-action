@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "futureware-tech/simulator-action",
+    "synced_tag": "v6",
+    "synced_commit": "c768f52966d5f70335ec77881f9806b24a52f80e",
+    "archived": false
+  }
+}
